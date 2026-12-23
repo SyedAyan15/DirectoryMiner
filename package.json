@@ -1,0 +1,36 @@
+{
+  "name": "market-intel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Crunchbase + Clutch company intelligence warehouse and dashboard",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "serve": "tsx src/server/index.ts",
+    "dev:api": "tsx watch src/server/index.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "setup:browser": "playwright install chromium",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "csv-parse": "^7.0.2",
+    "playwright": "^1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.1.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2"
+  }
+}
